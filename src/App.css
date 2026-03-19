@@ -1,38 +1,52 @@
-.App {
-  text-align: center;
+/* --- ESTILOS EXCLUSIVOS PARA EL FOOTER --- */
+
+/* Contenedor de iconos y enlaces de contacto */
+.btn-social {
+  transition: transform 0.3s ease, color 0.3s ease;
+  display: inline-block;
+  text-decoration: none;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Efecto para LinkedIn y GitHub */
+.btn-social:hover {
+  transform: translateY(-3px);
+  color: #0d6efd !important; /* Azul profesional */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Estilo para los enlaces de WhatsApp con texto */
+.whatsapp-link {
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  text-decoration: none;
 }
 
-.App-link {
-  color: #61dafb;
+/* Resalte para el número de España (Principal) */
+.whatsapp-es:hover {
+  color: #25D366 !important; /* Verde WhatsApp */
+  transform: translateX(-5px); /* Pequeño movimiento a la izquierda */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+/* Estilo más discreto para el número de Perú */
+.whatsapp-pe {
+  opacity: 0.8;
+}
+
+.whatsapp-pe:hover {
+  opacity: 1;
+  color: #128C7E !important; /* Verde oscuro Business */
+}
+
+/* Ajuste de iconos de WhatsApp */
+.whatsapp-link i {
+  font-size: 1.2rem;
+}
+
+/* Responsivo: Centrar todo en móviles */
+@media (max-width: 768px) {
+  .whatsapp-link {
+    justify-content: center;
+    margin-bottom: 10px;
   }
 }
